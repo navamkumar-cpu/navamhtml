@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learnify - Online Learning</title>
+
+    <link rel="stylesheet" href="capstoneproject.css">
+</head>
+<script>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f8f9fc;
+    color: #222;
+}
+
+/* Navigation Bar */
+
+header {
+    background: white;
+    padding: 20px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: #3478db;
+    font-size: 28px;
+}
+
+header input {
+    width: 35%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 25px;
+    font-size: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #3478db;
+    border: 1px solid #3478db;
+    padding: 11px 22px;
+    border-radius: 25px;
+    margin-left: 10px;
+}
+
+nav .signup {
+    background: #3478db;
+    color: white;
+}
+
+/* Hero Section */
+
+.hero {
+    text-align: center;
+    padding: 75px 20px;
+    background: linear-gradient(120deg, #e2efff, #f4f6ff);
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 25px;
+}
+
+.hero p {
+    font-size: 19px;
+    color: #666;
+    line-height: 1.6;
+}
+
+.search {
+    margin-top: 35px;
+}
+
+.search input {
+    width: 270px;
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 25px;
+    font-size: 15px;
+}
+
+button {
+    background: #3478db;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+/* Categories */
+
+.categories {
+    padding: 50px 5%;
+    text-align: center;
+}
+
+.categories h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.category-container {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 20px;
+}
+
+.category {
+    background: white;
+    padding: 30px 10px;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px #eee;
+}
+
+.category span {
+    font-size: 35px;
+}
+
+.category h3 {
+    margin-top: 15px;
+    font-size: 17px;
+}
+
+.category:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+/* Featured Courses */
+
+.featured {
+    padding: 40px 5%;
+}
+
+.featured-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.featured-heading h2 {
+    font-size: 32px;
+}
+
+.filters {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.filters select {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+}
+
+.course-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.course {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px #ddd;
+}
+
+.course img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.course-info {
+    padding: 20px;
+}
+
+.course-info h3 {
+    margin-bottom: 12px;
+}
+
+.course-info p {
+    margin-bottom: 12px;
+    color: #666;
+}
+
+.rating {
+    color: #eab308 !important;
+}
+
+.price {
+    color: #3478db;
+}
+
+.course-info button {
+    margin-top: 10px;
+    border-radius: 7px;
+}
+
+.course:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+/* Footer */
+
+footer {
+    background: #1d3557;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 40px;
+}
+
+footer p {
+    margin-top: 10px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+
+    .category-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .course-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+
+    header {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    header input {
+        width: 100%;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .category-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .course-container {
+        grid-template-columns: 1fr;
+    }
+
+    .filters {
+        flex-wrap: wrap;
+    }
+}
+
+
+<script>
+
+<body>
+
+    <!-- Navigation Bar -->
+
+    <header>
+        <h2 class="logo">Learnify</h2>
+
+        <input type="text" placeholder="Search courses, topics...">
+
+        <nav>
+            <a href="#">Login</a>
+            <a href="#" class="signup">Sign Up</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+
+    <section class="hero">
+
+        <h1>Unlock Your Potential with Online Learning</h1>
+
+        <p>
+            Join thousands of learners and access top-rated courses
+            from expert instructors. Learn anytime, anywhere.
+        </p>
+
+        <div class="search">
+            <input type="text" placeholder="What do you want to learn?">
+            <button>Find Courses</button>
+        </div>
+
+    </section>
+
+    <!-- Popular Categories -->
+
+    <section class="categories">
+
+        <h2>Popular Categories</h2>
+
+        <div class="category-container">
+
+            <div class="category">
+                
+                <h3>Development</h3>
+            </div>
+
+            <div class="category">
+              
+                <h3>Design</h3>
+            </div>
+
+            <div class="category">
+              
+                <h3>Business</h3>
+            </div>
+
+            <div class="category">
+            
+                <h3>Languages</h3>
+            </div>
+
+            <div class="category">
+           
+                <h3>Academics</h3>
+            </div>
+
+            <div class="category">
+          
+                <h3>Music</h3>
+            </div>
+
+            <div class="category">
+      
+                <h3>Lifestyle</h3>
+            </div>
+
+            <div class="category">
+                <span>🧪</span>
+                <h3>Science</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Featured Courses -->
+
+    <section class="featured">
+
+        <div class="featured-heading">
+            <h2>Featured Courses</h2>
+
+            <div class="filters">
+                <label>Level:</label>
+                <select>
+                    <option>All</option>
+                    <option>Beginner</option>
+                    <option>Intermediate</option>
+                    <option>Advanced</option>
+                </select>
+
+                <label>Price:</label>
+                <select>
+                    <option>All</option>
+                    <option>Free</option>
+                    <option>Paid</option>
+                </select>
+
+                <label>
+                    <input type="checkbox"> Certificate
+                </label>
+            </div>
+        </div>
+
+        <div class="course-container">
+
+            <!-- Course 1 -->
+
+            <div class="course">
+                <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800">
+
+                <div class="course-info">
+                    <h3>Modern Web Development Bootcamp</h3>
+                    <p>Learn HTML, CSS and Web Development.</p>
+                    <h3 class="price">₹999</h3>
+                    <button>Enroll Now</button>
+                </div>
+            </div>
+
+            <!-- Course 2 -->
+
+            <div class="course">
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800">
+
+                <div class="course-info">
+                    <h3>Graphic Design Masterclass</h3>
+                    <p>Learn creative graphic designing skills.</p>
+                    <h3 class="price">₹799</h3>
+                    <button>Enroll Now</button>
+                </div>
+            </div>
+
+            <!-- Course 3 -->
+
+            <div class="course">
+                <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=800">
+
+                <div class="course-info">
+                    <h3>Business Analytics Fundamentals</h3>
+                    <p>Learn business and data analytics.</p>
+                    <h3 class="price">₹1199</h3>
+                    <button>Enroll Now</button>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+        <h2>Learnify</h2>
+        <p>Learn Anytime, Anywhere.</p>
+        <p>© 2026 Learnify. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
